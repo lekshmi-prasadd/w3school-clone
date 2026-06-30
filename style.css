@@ -1,0 +1,254 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+header {
+  height: 40px;
+  padding: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-container {
+  width: 50px;
+  height: 50px;
+}
+.logo-container a {
+  display: block;
+  width: 100%;
+}
+.logo-container a img {
+  display: block;
+  width: 100%;
+}
+.list {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}
+.search {
+  display: flex;
+  border: 1px solid #bebebe;
+  padding: 10px 8px;
+  border-radius: 22px;
+}
+.search input {
+  border: none;
+}
+.search img {
+  display: block;
+  width: 20px;
+}
+.dots {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.dots div {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background-color: black;
+}
+.links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.links a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+.links .button {
+  padding: 10px 16px;
+  background-color: #059862;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+}
+#home {
+  background: #282a35;
+  height: 90vh;
+}
+.lang {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+.lang li {
+  list-style: none;
+  color: white;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 120px;
+}
+.content h1 {
+  color: white;
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 4px;
+}
+.content h3 {
+  color: burlywood;
+  text-align: center;
+  font-size: 24px;
+}
+.main-search {
+  display: flex;
+  align-items: center;
+  border-radius: 24px;
+  overflow: hidden;
+  width: max-content;
+  margin: 0 auto;
+}
+.main-search input {
+  display: block;
+  background: none;
+  border: none;
+  width: 300px;
+  padding: 12px 12px;
+  background-color: white;
+}
+.main-search input:focus {
+  outline: none;
+}
+.main-search div {
+  width: 20px;
+  padding: 10px 12px;
+  background-color: #059862;
+}
+.main-search div img {
+  display: block;
+  width: 100%;
+  filter: invert(1);
+}
+.content a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  text-decoration: underline;
+}
+
+#html-sec {
+  background-color: #d9eee1;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+#html-sec .left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.left h2 {
+  font-size: 60px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.left h6 {
+  font-size: 16px;
+  text-align: center;
+}
+.left .info-links {
+  border-radius: 24px;
+  border: none;
+  padding: 12px 30px;
+  color: white;
+  width: 75%;
+  margin: 0 auto;
+}
+.left .link1 {
+  background: green;
+}
+.left .link2 {
+  background-color: burlywood;
+}
+.left .link3 {
+  background: black;
+}
+.left .link4 {
+  background: pink;
+}
+#html-sec .right {
+  background-color: #e7e9eb;
+  padding: 24px 12px;
+  border-radius: 6px;
+  width: 30%;
+  border: 1px solid #bebebe;
+}
+.right .code {
+  background-color: white;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.right h5 {
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+.right .try {
+  border-radius: 24px;
+  border: none;
+  padding: 12px 30px;
+  color: white;
+  width: 75%;
+  background-color: green;
+  margin-top: 16px;
+}
+footer {
+  background-color: #282a35;
+  padding: 40px 100px;
+}
+.top-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 70%;
+  margin: 0 auto;
+}
+.top-foot img {
+  display: block;
+  width: 50px;
+}
+.top-foot a {
+  text-decoration: none;
+  color: darkkhaki;
+  font-size: 12px;
+}
+.center-foot {
+  color: white;
+  text-align: center;
+  display: flex;
+  gap: 75px;
+  margin-top: 20px;
+  justify-content: center;
+}
+.center-foot ul h6 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.center-foot ul {
+  list-style: none;
+}
+.center-foot ul li {
+  font-size: 12px;
+}
+footer  p {
+  text-align: center;
+  color: white;
+  font-size: 10px;
+  margin-top: 16px;
+}
